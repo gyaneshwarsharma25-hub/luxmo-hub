@@ -22,7 +22,7 @@ export default function ContactPage() {
           <Reveal>
             <Eyebrow>Contact Us</Eyebrow>
             <h1 className="mt-4 max-w-xl text-4xl font-semibold tracking-tight sm:text-5xl text-balance">
-              Let's size your solar system
+              Let&apos;s size your solar system
             </h1>
             <p className="mt-4 max-w-md text-paper/65">
               Fill in the form below, or reach us directly — we typically reply within a few hours.

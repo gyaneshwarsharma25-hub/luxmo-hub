@@ -65,7 +65,7 @@ export default function ServicesPage() {
               Everything between a rooftop and a running system
             </h1>
             <p className="mt-5 max-w-lg text-paper/65">
-              We don't just sell equipment — we design, install and maintain the system it becomes.
+              We don&apos;t just sell equipment... just sell equipment — we design, install and maintain the system it becomes.
             </p>
             <Button href="/contact#quote" variant="primary" className="mt-8">
               Book a Free Site Survey
