@@ -85,7 +85,7 @@ export default async function BlogPostPage({
           <div className="mt-14 flex flex-col items-start gap-4 rounded-xl2 border border-ink/10 p-6 sm:flex-row sm:items-center sm:justify-between dark:border-paper/10">
             <div>
               <p className="font-display text-base font-semibold">Have a question about sizing your system?</p>
-              <p className="mt-1 text-sm text-ink/55 dark:text-paper/55">We'll size it for free — usually within the day.</p>
+              <p className="mt-1 text-sm text-ink/55 dark:text-paper/55">We&apos;ll size it for free — usually within the day.</p>
             </div>
             <Button href="/contact#quote">Request a Quote</Button>
           </div>
